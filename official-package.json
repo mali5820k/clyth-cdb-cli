@@ -1,0 +1,6 @@
+{
+  "repository": "https://github.com/mali5820k/clyth-cdb-cli",
+  "repositoryName": "clyth-cdb-cli",
+  "scope": "Command-line client of the cdb engine.",
+  "status": "experimental"
+}

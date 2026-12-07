@@ -1,0 +1,22 @@
+{
+  "compiler": "1.0.0",
+  "credits": [
+    "Muhammad H. Ali (mali5820k)"
+  ],
+  "dependencies": [
+    "cdb@0.1.0"
+  ],
+  "license": "MIT",
+  "name": "cdb_cli",
+  "repository": "https://github.com/mali5820k/clyth-cdb-cli",
+  "resources": [
+    "README.md",
+    "examples/tape.clyth",
+    "tests/check.py",
+    "ExternalLicenses.json",
+    "ExternalLicenses.md",
+    "UPSTREAM_PROVENANCE.md",
+    "scripts/render-licenses.py"
+  ],
+  "version": "0.1.0"
+}
